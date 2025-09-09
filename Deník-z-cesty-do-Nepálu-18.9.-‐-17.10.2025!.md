@@ -1,0 +1,1 @@
+Plán cesty: [text](url)
