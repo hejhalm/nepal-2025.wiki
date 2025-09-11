@@ -1,9 +1,21 @@
-# Manaslu circuit and Annapurna circuit with Tilicho Lake 30 Days trip
+# Vznik
+Tento plán vznikal postupně od podzima 2024 kdy jsem dostal od dobrého kamaráda referenci na šerpu se kterým podnikl v Nepálu několik vydařených cest. Tak jsem mu napsal a po výměně zpráv na WhatsUpu vznikl na jaře 2025 tento plán. 
+
+# Plán od šerpy Phurkela
+ 
+Manaslu circuit and Annapurna circuit with Tilicho Lake 30 Days trip
 This trekking program is combined of two different popular treks (Manaslu circuit and Annapurna circuit including Tilicho Lake). This program details are actually suitable for you as per your interest and time you mentioned me. Lot of places/things has tried to include in program to get good experience in your first visit in Nepal. The day-by-day plan as below in short cut. 
-- Day 01/19th Sep: Arrival in Kathmandu 1370m, transfer to hotel and payment/prepare of trek/few hours sightseeing.
-- Day 02/20th Sep: Kathmandu to soti khola drive by jeep with trekking Guide and porter. drive 6/7 hours.
-- Day 03/21st Sep: trek from soti khola to khorla besi 920m 6/7 hr.
-- Day 04/22nd Sep: trek from khorla besi to Jagat 1340m. 6/7 hr.
+
+## Day 01/19th Sep
+Arrival in Kathmandu 1370m, transfer to hotel and payment/prepare of trek/few hours sightseeing.
+
+## Day 02/20th Sep
+Kathmandu to soti khola drive by jeep with trekking Guide and porter. drive 6/7 hours.
+
+## Day 03/21st Sep
+Trek from soti khola to khorla besi 920m 6/7 hr.
+
+## Day 04/22nd Sep: trek from khorla besi to Jagat 1340m. 6/7 hr.
 - Day 05/23rd Sep: trek from Jagat to Deng 1860m. 7 hr.
 - Day 06/24th Sep: trek from Deng to Namrung 2630m. 6 hr.
 - Day 07/25th Sep: trek from Namrung to Lho village 3180m. 4/5 hr.
