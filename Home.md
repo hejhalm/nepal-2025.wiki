@@ -7,6 +7,7 @@ tbd
 
 # Deníček z cesty
 * [Den D - odlet](day00)
+<!-- 
 #### * [Den 1 - přílet do Káthmándú](day01)
 #### * [Den 2 ](day02)
 #### * [Den 3](day03)
@@ -36,6 +37,6 @@ tbd
 #### * [Den 27](day27)
 #### * [Den 28](day28)
 #### * [Den 29 - odlet domů](day29)
-
+--> 
 --------
 
