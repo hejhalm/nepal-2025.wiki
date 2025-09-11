@@ -40,10 +40,12 @@ This trekking program is combined of two different popular treks (Manaslu circui
 # Přípravy
 tbd
 
-# Den D - odlet
+# Deníček z cesty
+
+## Den D - odlet
 tbd
 
-# Den 1 - přílet do Káthmándú
+## Den 1 - přílet do Káthmándú
 tbd
 
 
