@@ -1,9 +1,6 @@
 # Geneze
 Tento plán vznikal postupně od podzimu 2024 kdy jsem dostal od dobrého kamaráda referenci na šerpu se kterým podnikl v Nepálu několik vydařených cest. Tak jsem mu napsal a po výměně zpráv přes WhatsUp vznikl na jaře 2025 tento plán.
 
-# Před cestou
-tbd
-
 # Plán cesty od našeho šerpy Phurkela 
 
 **Manaslu circuit and Annapurna circuit with Tilicho Lake 30 Days trip**
@@ -39,4 +36,14 @@ This trekking program is combined of two different popular treks (Manaslu circui
 - Day 27/15th Oct: free/shopping day in Kathmandu.
 - Day 28/16th Oct: free/shopping last day in Kathmandu.
 - Day 29/17th Oct: Departure from Kathmandu/fly back to home country.
+
+# Přípravy
+tbd
+
+# Den D - odlet
+tbd
+
+# Den 1 - přílet do Káthmándú
+tbd
+
 
