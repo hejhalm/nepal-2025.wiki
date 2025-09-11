@@ -6,8 +6,7 @@ Tento plán vznikal postupně od podzimu 2024 kdy jsem dostal od dobrého kamar�
 tbd
 
 # Deníček z cesty
-* [Den D - odlet](denik/day00)
-* [Den 1 - přílet do Káthmándú](denik/day01)
-tbd
+* [Den D - odlet](day00)
+* [Den 1 - přílet do Káthmándú](day01)
 
 
