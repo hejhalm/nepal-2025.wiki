@@ -31,3 +31,6 @@ This trekking program is combined of two different popular treks (Manaslu circui
 - Day 27/15th Oct: free/shopping day in Kathmandu.
 - Day 28/16th Oct: free/shopping last day in Kathmandu.
 - Day 29/17th Oct: Departure from Kathmandu/fly back to home country.
+ 
+------
+[Back to Home](Home)
