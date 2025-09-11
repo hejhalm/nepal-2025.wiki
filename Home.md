@@ -1,1 +1,1 @@
-Plán cesty: [text](url)
+[Plán cesty od našeho šerpy](Plan-cesty.md)
