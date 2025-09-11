@@ -1,8 +1,8 @@
-# Vznik
+# Geneze
 Tento plán vznikal postupně od podzimu 2024 kdy jsem dostal od dobrého kamaráda referenci na šerpu se kterým podnikl v Nepálu několik vydařených cest. Tak jsem mu napsal a po výměně zpráv přes WhatsUp vznikl na jaře 2025 tento plán.
 
 # Před cestou
-
+tbd
 
 # Manaslu circuit and Annapurna circuit with Tilicho Lake 30 Days trip
 This trekking program is combined of two different popular treks (Manaslu circuit and Annapurna circuit including Tilicho Lake). This program details are actually suitable for you as per your interest and time you mentioned me. Lot of places/things has tried to include in program to get good experience in your first visit in Nepal. The day-by-day plan as below in short cut.
