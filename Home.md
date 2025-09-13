@@ -3,7 +3,9 @@ Tento plán vznikal postupně od podzimu 2024 kdy jsem dostal od dobrého kamar�
 * [Plán cesty od našeho šerpy Phurkela](Trip-plan)
 
 # Přípravy
-tbd
+Čim více je času, tim vice mám tendenci vymýšlet nesmysly. Jíťa má obavu aby ji nebyla zima, tak kupuje zimni spacak do -20ti.Já řeším zase rukavice... Veci s sebou postupne shromazdujeme v pokoji k finalni selekci. [Finalni seznam výbavy je zde](vybava).
+
+Tyden pred odletem prichazi z Kathmandu zpravy o nepokojich generace Z pote co vlada nechala zablokovat socialni site. Doufame ze se vse uklidni.
 
 # Deníček z cesty
 * [Den D - odlet](day00)
