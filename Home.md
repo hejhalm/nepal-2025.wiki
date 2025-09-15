@@ -3,7 +3,8 @@ Tento plán vznikal postupně od podzimu 2024 kdy jsem dostal od dobrého kamar�
 * [Plán cesty od našeho šerpy Phurkela](Trip-plan)
 
 # Přípravy
-Čim více je času, tim vice mám tendenci vymýšlet nesmysly. Jíťa má obavu aby ji nebyla zima, tak kupuje zimní spacák do -20ti. Já řeším zase rukavice... Věci s sebou postupne shromažďujeme v pokoji k finální selekci. [Finální seznam výbavy je zde](vybava).
+Čim více je času, tim vice mám tendenci vymýšlet nesmysly. Jíťa má obavu aby ji nebyla zima, tak kupuje zimní spacák do -20ti. Já řeším zase rukavice... Věci s sebou postupne shromažďujeme v pokoji k finální selekci. 
+* [Finální seznam výbavy je zde](vybava).
 
 Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z poté co vláda nechala zablokovat sociální sítě. Doufáme že se vše uklidní. V pondělí před odletem píše náš šerpa že se situace uklidnila, čas se zrychluje a náš odlet se tryskem blíží.
 
