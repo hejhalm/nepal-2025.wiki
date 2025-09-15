@@ -1,7 +1,7 @@
 # Výbava 
 
 ## Technické vybavení
-- batoh 40l (s pláštěnkou a vnitřním 50l nepromokavým vakem)
+- batoh 40l (s pláštěnkou a vnitřním 50l nepromokavým vakem Six Moon Designs Pack Liner 50 l)
 - nůž
 - šitíčko
 - čelovka
