@@ -14,6 +14,8 @@
 - termoska
 - hydrovak platypus 3l
 - trekové hůlky
+- 3M univerzální izolační páska
+- mačky (zajistí nám šerpa, nahoře může být čerstvý sníh)
 - zámky na transportní zavazadla (vše co bude v letadle v podpalubí obalíme folií a zajistíme zámkem)
 - nepromokavé obaly (používáme Sea to Summit Lightweight Dry Bag různé velikosti - slouží zároveň jako organizéry v batohu)
 
