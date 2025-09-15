@@ -1,7 +1,5 @@
 # Výbava 
 
-![Under construction - page will be ready soon!](icons/under-construction.jpg)
-
 ## Technické vybavení
 - batoh 40l (s pláštěnkou a vnitřním 50l nepromokavým vakem)
 - nůž
@@ -11,11 +9,12 @@
 - mobil ve vodotěsném obalu, stažené offline mapy Nepálu (aplikace Mapy.com, CoMaps)
 - powerbanka, skládací solární panel, sada kabelů, nabíječka do zásuvky
 - 4x malá karabina
-- lékárnička (základní obvazy, náplasti, dezinfekce, ibalgin, kapky do očí, léky na alergii, rehydratační roztok)
+- lékárnička (základní obvazy, náplasti, dezinfekce, ibalgin, kapky do očí, léky na alergii, rehydratační roztok, širokospektrání antibiotika)
 - filtr na vodu (Sawyer) + skládací lahev Evernew 1l
 - termoska
 - hydrovak platypus 3l
 - trekové hůlky
+- zámky na transportní zavazadla (vše co bude v letadle v podpalubí obalíme folií a zajistíme zámkem)
 
 ## Oblečení na trek
 - nepromokavé převlekové kalhoty, goretexová bunda
@@ -29,7 +28,6 @@
 - 1x fleece mikina
 - 1x vesta
 - 1x péřová bunda
-![veci na trek](img/vybava01.jpeg)
 
 ## Osobní vybavení
 - papírový deník, 2x tužka
@@ -43,16 +41,17 @@
 - 1l slivovice
 - sušené maso
 - oříšky, rozinky, sušené švestky
-- vitamíny (C, magnesium))
+- vitamíny (C, magnesium)
 
 ## Věci do města a na cestu
-Věci zůstanou v hotelu v depositu.
+Tyto věci zůstanou v hotelu v depositu v transportním kufru:
 - sandály
 - 2x trenýrky, 2x ponožky
 - 1x košile s krátkým rukávem
 - 1x turistické dlouhé kalhoty slabé
 - originál pasu, kartička zdravotního pojištění, kartička pojištění AlpenVerein
 
+![veci na trek](img/vybava01.jpeg)
 
 ------
 [Back to Home](Home)
