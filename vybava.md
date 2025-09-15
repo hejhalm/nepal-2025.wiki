@@ -15,6 +15,7 @@
 - hydrovak platypus 3l
 - trekové hůlky
 - zámky na transportní zavazadla (vše co bude v letadle v podpalubí obalíme folií a zajistíme zámkem)
+- nepromokavé obaly (používáme Sea to Summit Lightweight Dry Bag různé velikosti - slouží zároveň jako organizéry v batohu)
 
 ## Oblečení na trek
 - nepromokavé převlekové kalhoty, goretexová bunda
