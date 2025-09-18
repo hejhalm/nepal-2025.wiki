@@ -14,7 +14,7 @@ Odlétáme na čas, cesta do Istambulu ubíhá rychle...
 ![dobrota v letadle](img/d00p2.jpeg)
 
 a za 2 hodiny jdeme na přistání...   
-![sunset](d00p3.jpeg)
+![sunset](img/d00p3.jpeg)
 
 
 
