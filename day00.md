@@ -8,5 +8,17 @@ Při nakládání batohů na vozík si Jíťa způsobila úraz prstu - asi ho bu
 
 ![před letištěm](img/d00p1.jpeg)
 
+
+Odlétáme na čas, cesta do Istambulu ubíhá rychle...   
+
+![dobrota v letadle](img/d00p2.jpeg)
+
+a za 2 hodiny jdeme na přistání...   
+![sunset](d00p3.jpeg)
+
+
+
+
+ 
 ------
 [Back to Home](Home)
