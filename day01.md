@@ -27,6 +27,8 @@ Fascinující cable art, provoz v Praze je proti mistnimu selanka...
 
 Po návratu na hotel si dáváme odpoledniho slofika. Pak jdeme vymenit penize, řešíme teplejši bundu pro Jitu a jdeme na veceri. 
 
+Po večeři balíme finálně na trek a jdeme spat ve 20:30, zítra nas ceka  7mi hodinovy presun aytem na start treku.
+
 
 
 ------
