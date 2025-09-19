@@ -16,5 +16,7 @@ Odlétáme na čas, cesta do Istambulu ubíhá rychle...
 a za 2 hodiny jdeme na přistání...   
 ![sunset](img/d00p3.jpeg)
 
-A jsme v Dreamlineru A330, tento let může být zajimavý, jeden mrňous k neutišení vlevo a druhý se za chilku přidává zprava... hledám rychle bílŷ šum :-)
+A jsme v Dreamlineru A330, tento let může být zajimavý, jeden mrňous k neutišení vlevo a druhý se za chilku přidává zprava... hledám rychle bílý šum :-)  
+
+
 [Back to Home](Home)

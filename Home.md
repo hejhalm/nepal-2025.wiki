@@ -10,8 +10,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 
 # Deníček z cesty
 * [Den D - odlet](day00)
-<!-- 
 * [Den 1 - přílet do Káthmándú](day01)
+<!-- 
 * [Den 2 ](day02)
 * [Den 3](day03)
 * [Den 4](day04)
