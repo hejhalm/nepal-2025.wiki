@@ -27,6 +27,8 @@ máme luxusní pokoj s vlastní koupelnou!
 jdeme prozkoumat okolí než bude tma a dáváme koupel v horské bystřině, voda je nečekaně teplá - venku jsou tropy, vysoká vlhkost a odhadem 25 stupňů...
 ![](img/d02p11.jpeg)
 ![](img/d02p12.jpeg)
+
+k večeři je Dal Bhat a knedlíčky Momo...  
 ![](img/d02p13.jpeg)
 
 ------
