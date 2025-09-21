@@ -12,8 +12,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den D - odlet](day00)
 * [Den 1 - přílet do Káthmándú](day01)
 * [Den 2 - přesun na start treku](day02)
+* [Den 3 - ze Sothi Khola do Khorlabesi](day03)
 <!-- 
-* [Den 3](day03)
 * [Den 4](day04)
 * [Den 5](day05)
 * [Den 6](day06)
