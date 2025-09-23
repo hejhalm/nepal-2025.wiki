@@ -30,7 +30,10 @@ Jítě se trochu rozpadají pohorky, tak jsme společně s naším nosičem Baka
 Večeře byla dnes tak velká, že se nedala ani sníst, zeleninové závitky s vejcem jsme ještě neměli a byly moc dobré, knedlíčky Momo jsou osvědčená klasika co nikdy nezklame, jen polévku s nudlemi už nikdy více - byl to těstovinový eintopf s trochou zeleniny
 ![](img/d05p12.jpeg)
 
-Už od předvčerejšího večera je celé údolí bez internetu, update posílám přes data která mi nasdílel náš průvodce.
+Dnešní lodge je pěkná dřevěná bouda, ve 21 hodin kdy píšu už zde zůstávají pouze kuchaři, trekaři, průvodci i nosiči se už chystají do postele na další dlouhý den..
+![](img/d05p12.jpeg)
+
+Poznámka pod čarou: Už od předvčerejšího večera je celé údolí bez internetu, update posílám přes data která mi nasdílel náš průvodce.
 
 ------
 [Back to Home](Home)
