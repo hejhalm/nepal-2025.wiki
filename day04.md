@@ -29,9 +29,9 @@ probíháme poslední vodopád...
 ![](img/d04p11.jpeg)
 
 a už vidíme dnešní cíl Jagat...
-![](img/d04p.jpeg)
-![](img/d04p.jpeg)
-![](img/d04p.jpeg)
+![tbd](img/d04p12.jpeg)
+![tbd](img/d04p13.jpeg)
+![tbd](img/d04p14.jpeg)
 
 ------
 [Back to Home](Home)
