@@ -19,8 +19,8 @@ Krajina je stále více vysokohorská, rýžová pole postupně střídá kukuř
 ![](img/d05p6.jpeg)
 ![](img/d05p7.jpeg)
 ![](img/d05p8.jpeg)
-
-a po 8mi hodinách chůze vidíme Deng, naší dnešní konečnou stanici...
+ 
+Přestože už jsme nad úrovní Sněžky, je stále vedro a slunce pálí jako u moře, vítáme když se dostáváme do úzkého kaňonu nebo do stínu stromů. Po 8mi hodinách chůze vidíme Deng, naší dnešní konečnou stanici...
 ![](img/d05p9.jpeg)
 ![](img/d05p10.jpeg)
 
