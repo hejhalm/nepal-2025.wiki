@@ -15,8 +15,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 3 - ze Sothi Khola do Khorlabesi](day03)
 * [Den 4 - cesta do Jagatu](day04)
 * [Den 5 - konopnou stezkou do Dengu](day05)
+* [Den 6 - nekonečným údolím do Namrungu](day06)
 <!-- 
-* [Den 6](day06)
 * [Den 7](day07)
 * [Den 8](day08)
 * [Den 9](day09)

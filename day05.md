@@ -24,7 +24,7 @@ Přestože už jsme nad úrovní Sněžky, je stále vedro a slunce pálí jako 
 ![](img/d05p9.jpeg)
 ![](img/d05p10.jpeg)
 
-Jítě se trochu rozpadají pohorky, tak jsme společně s naším nosičem Bakalanem ktery ma lepidlo na gumu udělali nové boty Löwe Manaslu edition a doufáme že vydrží. Bavili se u toho všichni přítomní muži - místní i turisté..
+Jítě se trochu rozpadají pohorky, tak jsme společně s naším nosičem Balaranem ktery ma lepidlo na gumu udělali nové boty Löwe Manaslu edition a doufáme že vydrží. Bavili se u toho všichni přítomní muži - místní i turisté..
 ![](img/d05p11.jpeg)
 
 Večeře byla dnes tak velká, že se nedala ani sníst, zeleninové závitky s vejcem jsme ještě neměli a byly moc dobré, knedlíčky Momo jsou osvědčená klasika co nikdy nezklame, jen polévku s nudlemi už nikdy více - byl to těstovinový eintopf s trochou zeleniny
