@@ -33,5 +33,10 @@ a už vidíme dnešní cíl Jagat...
 ![tbd](img/d04p13.jpeg)
 ![tbd](img/d04p14.jpeg)
 
+Statistika dne:
+- vzdálenost: 18
+- nastoupáno: 976
+- čas chůze: 5:56
+
 ------
 [Back to Home](Home)

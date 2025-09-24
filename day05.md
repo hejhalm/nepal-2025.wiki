@@ -35,5 +35,10 @@ Dnešní lodge je pěkná dřevěná bouda, ve 21 hodin kdy píšu už zde zůst
 
 Poznámka pod čarou: Už od předvčerejšího večera je celé údolí bez internetu, update posílám přes data která mi nasdílel náš průvodce.
 
+Statistika dne:
+- vzdálenost: 23
+- nastoupáno: 1058
+- čas chůze: 7:46
+
 ------
 [Back to Home](Home)

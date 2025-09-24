@@ -28,5 +28,10 @@ mistní dívka taky...
 a tady dnes končíme  
 ![](img/d03p12.jpeg)
 
+Statistika dne:
+- vzdálenost: 19km
+- nastoupáno: 790m
+- čas chůze: 6:34
+
 ------
 [Back to Home](Home)
