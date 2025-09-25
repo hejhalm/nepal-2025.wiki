@@ -1,8 +1,8 @@
 # Den 6 - 24.9.2025
 
-Dnes nás čeká další dlouhý dne, vstáváme v 5:35, snídáme a opouštíme Deng chvilku po sedmé v zástupu dalších trekařů.
+Dnes nás čeká další dlouhý den, vstáváme v 5:35, snídáme a opouštíme Deng chvilku po sedmé v zástupu dalších trekařů.
 
-Jdeme vstříc úzké strmé rokli, na obzoru vidíme zasněžené vrcholky bezejmenných vrcholůlehce pod 6000 metrů...    
+Jdeme vstříc úzké strmé rokli, na obzoru vidíme zasněžené vrcholky bezejmenných vrcholů lehce pod 6000 metrů...    
 ![](img/d06p1.jpeg)
 
 Cesta je dnes zase užší a jdeme buď nahoru nebo dolů nebo skáčeme po kamenech...
@@ -10,7 +10,7 @@ Cesta je dnes zase užší a jdeme buď nahoru nebo dolů nebo skáčeme po kame
 ![](img/d06p3.jpeg)
 ![](img/d06p4.jpeg)
 
-Procházíme krajem Gurků, kromě toho že z tohoto etnika pochází dodnes velmi oceňovaní vojáci, jsou to také budhisté, proto míjíme kamenné zdi s modlitbami a stůpy nejrůznějších velikostí...
+Procházíme krajem Gurků, kromě toho že z tohoto etnika pochází dodnes velmi oceňovaní vojáci, jsou to také budhisté, proto míjíme kamenné zdi s modlitbami kterým se říká mani wall a stůpy nejrůznějších velikostí...
 ![](img/d06p5.jpeg)
 ![](img/d06p6.jpeg)
 
