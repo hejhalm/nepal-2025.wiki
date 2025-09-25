@@ -16,8 +16,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 4 - cesta do Jagatu](day04)
 * [Den 5 - konopnou stezkou do Dengu](day05)
 * [Den 6 - nekonečným údolím do Namrungu](day06)
+* [Den 7 - první výhled na Manaslu](day07)
 <!-- 
-* [Den 7](day07)
 * [Den 8](day08)
 * [Den 9](day09)
 * [Den 10](day10)
