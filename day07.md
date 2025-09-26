@@ -32,7 +32,7 @@ po obědě vyrážíme na aklimatizační vycházku ke klášteru, je odtud nád
 Statistika dne:
 - vzdálenost: 15 
 - nastoupáno: 823
-- čas chůze: 6:06 (s mnoha fotozastâvkami a aklimatizačním výdtupem)
+- čas chůze: 6:06 (s mnoha fotozastávkami a aklimatizačním výstupem)
 
 ------
 [Back to Home](Home)
