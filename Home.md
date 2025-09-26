@@ -17,8 +17,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 5 - konopnou stezkou do Dengu](day05)
 * [Den 6 - nekonečným údolím do Namrungu](day06)
 * [Den 7 - první výhled na Manaslu](day07)
+* [Den 8 - do Samagaonu, výchozího bodu horolezců na Manaslu](day08)
 <!-- 
-* [Den 8](day08)
 * [Den 9](day09)
 * [Den 10](day10)
 * [Den 11](day11)
@@ -42,3 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
+Celková statistika k 26.9.:
+- vzdálenost: 107
+- nastoupáno: 5661
+- čas chůze: 38:49 
