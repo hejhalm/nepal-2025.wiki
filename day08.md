@@ -43,10 +43,13 @@ Odpoledne jdeme na aklimatizační výlet k jezeru pod ledovcem, cesta vede pře
 ![](img/d08p14.jpeg)
 ![](img/d08p15.jpeg)
 
-Před večeří se potkáváme s trojicí českých horolezců kteří se právě vrátili z vrcholu Manaslu, jsou tobfajn kluci a povídáme s nimi celý večer, Jíťa se pohotově mění v ošetřovatelku a maže Jirkovi spáleniny na obličeji
+Budhistické pohřebiště, místní zesnulé pálí a popel pak zahrabou do země, zde je vidět rošt kde probíhá spopelnění a vedle domeček pro pozůstalé...
+![](img/d08p18.jpeg)
+
+Před večeří se potkáváme s trojicí českých horolezců kteří se právě vrátili z vrcholu Manaslu, jsou to fajn kluci a povídáme s nimi celý večer, Jíťa se pohotově mění v ošetřovatelku a maže Jirkovi spáleniny na obličeji
 ![](img/d08p16.jpeg)
 
-Když už se chystáme na pokoji zalézt do spacáků tak nás kluci tahají zpět na dort kyerý pro ně upekl jejich kuchař - takové pozvání se neodmítá
+Když už se chystáme na pokoji zalézt do spacáků tak nás kluci tahají zpět na dort který pro ně upekl jejich kuchař - takové pozvání se neodmítá
 ![](img/d08p17.jpeg)
 
 Statistika dne:
