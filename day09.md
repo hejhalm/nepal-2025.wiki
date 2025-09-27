@@ -36,7 +36,7 @@ Jsme na místě a jsme opravdu rádi že dnes už výše nepůjdeme....
 Piloti helikoptér přistávají na metr přesně...
 ![](img/d09p15.jpeg)
 
-Na chvilku z mraků vykoukne i Manaslu East, nižší z obou vrcholů... 
+Na chvilku z mraků vykoukne i Manaslu East, nižší z obou vrcholů, hlavní vrchol z Base Campu vidět není... 
 ![](img/d09p16.jpeg)
 
 Ještě jednu stylovou fotku a rychle dolů
@@ -45,7 +45,7 @@ Ještě jednu stylovou fotku a rychle dolů
 Kousek pod Base Campem se otáčíme a Manaslu se s námi loučí
 ![](img/d09p18.jpeg)
 
-Cestou dolů nám to nedá, je smutný co někteřílidé dokáží za sebou zanechat za spoušť
+Cestou dolů nám to nedá, je smutný co někteří lidé dokáží za sebou zanechat za spoušť
 ![](img/d09p20.jpeg)
 
 Statistika dne:
