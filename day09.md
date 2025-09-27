@@ -48,6 +48,8 @@ Kousek pod Base Campem se otáčíme a Manaslu se s námi loučí
 Cestou dolů nám to nedá, je smutný co někteří lidé dokáží za sebou zanechat za spoušť
 ![](img/d09p20.jpeg)
 
+Zítra nás čeká Samdo, další den Dharmasala a pak už Larke Pass a dolů do údolí, od zítřka to taky bude všelijaké s WiFi a elektřinou, tak je možné že další aktualizace bude až opět sejdeme do moderního světa...
+
 Statistika dne:
 - vzdálenost: 16 
 - nastoupáno: 1345
