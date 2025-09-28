@@ -19,8 +19,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 7 - první výhled na Manaslu](day07)
 * [Den 8 - do Samagaonu, výchozího bodu horolezců na Manaslu](day08)
 * [Den 9 - aklimatizační výstup do Manaslu Base Camp](day09)
+* [Den 10 - kolem řeky do Samdo](day10)
 <!-- 
-* [Den 10](day10)
 * [Den 11](day11)
 * [Den 12](day12)
 * [Den 13](day13)        
@@ -42,7 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 27.9.:
-- vzdálenost: 123
-- nastoupáno: 7006
-- čas chůze: 45:08
+Celková statistika k 28.9.:
+- vzdálenost: 135
+- nastoupáno: 7500
+- čas chůze: 48:22
