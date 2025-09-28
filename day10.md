@@ -32,7 +32,7 @@ Stahují se mraky tak se veacíme a obdivujeme jakým způsobem místní uklíze
 ![](img/d10p15.jpeg)
 ![](img/d10p16.jpeg)
 
-Vrátili jsme se přesně s prvními kapkami deště, před večeří se vyčasilo a ukázaly se nám vzdálené vrcholky hor
+Vrátili jsme se přesně s prvními kapkami deště, před večeří se vyčasilo a ukázaly se nám vzdálené vrcholky hor Rani Peak (6693) a Himal Chuli (7893).
 ![](img/d10p17.jpeg)
 
 Statistika dne:
