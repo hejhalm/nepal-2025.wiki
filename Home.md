@@ -21,8 +21,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 9 - aklimatizační výstup do Manaslu Base Camp](day09)
 * [Den 10 - kolem řeky do Samdo](day10)
 * [Den 11 - do Dharmasaly](day11)
+* [Den 12 - přechod přes Larke Pass](day12)
 <!-- 
-* [Den 12](day12)
 * [Den 13](day13)        
 * [Den 14](day14)
 * [Den 15](day15)
@@ -42,7 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 29.9.:
-- vzdálenost: 145
-- nastoupáno: 8417
-- čas chůze: 52:02
+Celková statistika k 30.9.:
+- vzdálenost: 162
+- nastoupáno: 9165
+- čas chůze: 58:17
