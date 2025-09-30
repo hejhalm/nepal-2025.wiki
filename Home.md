@@ -43,6 +43,6 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 --> 
 
 Celková statistika k 29.9.:
-- vzdálenost: 147
-- nastoupáno: 7994
-- čas chůze: 51:36
+- vzdálenost: 145
+- nastoupáno: 8417
+- čas chůze: 52:02

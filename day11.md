@@ -35,9 +35,9 @@ Po jídle jdeme na procházku na kopec a pomalu přichází mlha která do veče
 ![](img/d11p14.jpeg)
 
 Statistika dne:
-- vzdálenost: 12
-- nastoupáno: 494
-- čas chůze: 3:14
+- vzdálenost: 10
+- nastoupáno: 917
+- čas chůze: 3:40
 
 ------
 [Back to Home](Home)
