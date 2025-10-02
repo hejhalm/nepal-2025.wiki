@@ -23,7 +23,7 @@ A zastavujeme se u Milarepovy jeskyně kde je dnes malá stupa a altánek s nád
 ![](img/d13p10.jpeg)
 ![](img/d13p11.jpeg)
 
-Pomalu se vracíme do civilizace, Tea Houses jsou honosnější, ale nabídka je stále velmi podobná, zde jsme obědvali a dali si obligátní Dhal Bat ve kterém byly vynikající místní houby podobné našim chorošům...
+Pomalu se vracíme do civilizace, Tea Houses jsou honosnější, ale nabídka je stále velmi podobná, zde jsme obědvali a dali si obligátní Dhal Bat ve kterém byly vynikající místní houby podobné našim chorošům, náš nosič jí zná, dával nám jí ochutnat když jsme schazeli k místu oběda, místní jí nazývají Nepali Red, patří k rodu [Ganoderma](https://en.m.wikipedia.org/wiki/Ganoderma)...
 ![](img/d13p12.jpeg)
 ![](img/d13p13.jpeg)
 
