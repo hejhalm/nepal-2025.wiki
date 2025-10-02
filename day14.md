@@ -22,7 +22,7 @@ Dnes relaxujeme na místní poměry v luxusním prostředí...
 Navečer přichází další trekaři a v dining roomu je rušno...
 ![](img/d14p10.jpeg)
 
-Po večeři diskutujeme další program a rozhodujeme o změně - zítra nepůjdeme do Chame, ale pouze do Dharapani odkud vyrazíme do původního cíle. 
+Po večeři diskutujeme další program a rozhodujeme o změně - zítra nepůjdeme do Chame, ale pouze do Dharapani odkud vyrazíme do původního cíle pozítří. 
 
 Statistika dne:
 - vzdálenost: 0
