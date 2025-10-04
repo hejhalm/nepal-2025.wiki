@@ -31,7 +31,7 @@ Chame je centrum regionu a je zde vidět i novou moderní zástavbu...
 ![](img/d16p14.jpeg)
 ![](img/d16p15.jpeg)
 
-Ubytováni jsme v centru, ve vlastní chatce kde je dokonce i karma a teče teplá voda! Po obědě sedíme ale vedle jídelny kde jsou kamna a teplo, začalo cedit, jsme rádi že když jsme přicházeli tak pršelo jen drobně...
+Ubytováni jsme v centru, ve vlastní chatce kde je dokonce i karma a teče teplá voda! Po obědě sedíme v mistnosti vedle jídelny. Jsou zde kamna a teplo, začalo cedit, jsme rádi že když jsme přicházeli tak pršelo jen drobně...
 ![](img/d16p16.jpeg)
 
 K večeru pršet přestává, jdeme se podívat na místní horké prameny, do vody se nám moc nechce, zdá se, že se tady střídá celá osada...
@@ -43,7 +43,7 @@ Vracíme se, večeříme a připravujeme se na zítra.
 Statistika dne:
 - vzdálenost: 16
 - nastoupáno: 971
-- čas chůze: 5:08
+- čas chůze: 4:05
 
 ------
 [Back to Home](Home)
