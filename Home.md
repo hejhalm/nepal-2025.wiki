@@ -25,8 +25,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 13 - vzhůru do údolí](day13)        
 * [Den 14 - odpočinkový den](day14)
 * [Den 15 - sestup do Dharapani](day15)
+* [Den 16 - propršený začátek Anapurna treku](day16)
 <!-- 
-* [Den 16](day16)
 * [Den 17](day17)
 * [Den 18](day18)
 * [Den 19](day19)
@@ -42,7 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 3.10.:
-- vzdálenost: 194
-- nastoupáno: 10125
-- čas chůze: 67:12
+Celková statistika k 4.10.:
+- vzdálenost: 210
+- nastoupáno: 11096
+- čas chůze: 72:20
