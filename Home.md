@@ -24,8 +24,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 12 - přechod přes Larke Pass](day12)
 * [Den 13 - vzhůru do údolí](day13)        
 * [Den 14 - odpočinkový den](day14)
+* [Den 15 - sestup do Dharapani](day15)
 <!-- 
-* [Den 15](day15)
 * [Den 16](day16)
 * [Den 17](day17)
 * [Den 18](day18)
@@ -42,7 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 2.10.:
-- vzdálenost: 178
-- nastoupáno: 9411
-- čas chůze: 63:00
+Celková statistika k 3.10.:
+- vzdálenost: 194
+- nastoupáno: 10125
+- čas chůze: 67:12
