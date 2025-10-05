@@ -26,8 +26,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 14 - odpočinkový den](day14)
 * [Den 15 - sestup do Dharapani](day15)
 * [Den 16 - propršený začátek Anapurna treku](day16)
+* [Den 17 - cesta vzhůru na Upper Pisang](day17)
 <!-- 
-* [Den 17](day17)
 * [Den 18](day18)
 * [Den 19](day19)
 * [Den 20](day20)
@@ -42,7 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 4.10.:
-- vzdálenost: 210
-- nastoupáno: 11096
-- čas chůze: 71:17
+Celková statistika k 5.10.:
+- vzdálenost: 226
+- nastoupáno: 11951
+- čas chůze: 75:47
