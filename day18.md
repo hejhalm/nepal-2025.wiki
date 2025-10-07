@@ -1,6 +1,6 @@
 # Den 18 - 6.10.2025
 
-Vstáváme brzy, dnes násčeká dlouhá cesta do Manangu. Je jasno a pozorujeme východ slunce nad Anapurnou II (7937)...
+Vstáváme brzy, dnes nás čeká dlouhá cesta do Manangu. Je jasno a pozorujeme východ slunce nad Anapurnou II (7937)...
 ![](img/d18p1.jpeg)
 ![](img/d18p2.jpeg)
 ![](img/d18p3.jpeg)
@@ -36,8 +36,7 @@ U cesty sympatický děda prodává čerstvě pečené buchty... neodolali jsme.
 ![](img/d18p17.jpeg)
 ![](img/d18p18.jpeg)
 
-![](img/d18p6.jpeg)
-malu se pred nami otevira údolí Manang s letistem a v pozadí Anapurna III (7555)
+Pomalu se před námi otevírá údolí Manang s letištěm a v pozadí Anapurna III (7555)
 ![](img/d18p19.jpeg)
 
 Přijde nám že místní zde vypadají trochu jinak než v oblasti Ghorka...
