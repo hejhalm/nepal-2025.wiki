@@ -42,7 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 6.10.:
-- vzdálenost: 246
-- nastoupáno: 12826
-- čas chůze: 81:05
+Celková statistika k 7.10.:
+- vzdálenost: 255
+- nastoupáno: 13585
+- čas chůze: 84:30
