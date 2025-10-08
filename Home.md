@@ -29,8 +29,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 17 - cesta vzhůru na Upper Pisang](day17)
 * [Den 18 - výhledy na Anapurny cestou do Manangu](day18)
 * [Den 19 - Chito, chito, pani porjo!](day19)
+* [Den 20 - blížíme se k průsmyku](day20)
 <!-- 
-* [Den 20](day20)
 * [Den 21](day21)
 * [Den 22](day22)
 * [Den 23](day23)
@@ -42,7 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 7.10.:
-- vzdálenost: 255
-- nastoupáno: 13585
-- čas chůze: 84:30
+Celková statistika k 8.10.:
+- vzdálenost: 269
+- nastoupáno: 14389
+- čas chůze: 88:20
