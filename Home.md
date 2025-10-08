@@ -28,8 +28,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 16 - propršený začátek Anapurna treku](day16)
 * [Den 17 - cesta vzhůru na Upper Pisang](day17)
 * [Den 18 - výhledy na Anapurny cestou do Manangu](day18)
+* [Den 19 - Chito, chito, pani porjo!](day19)
 <!-- 
-* [Den 19](day19)
 * [Den 20](day20)
 * [Den 21](day21)
 * [Den 22](day22)
