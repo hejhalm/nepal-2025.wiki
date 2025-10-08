@@ -9,7 +9,7 @@ Dnes máme naplánovaný aklimatizační výstup na okolní kopce, první cílem
 Milarepa je ve zdejším údolí velmi oblíben, po stěnách visí kresby znázorňující celý jeho život, uprostřed je typický zdejší oltář se sochou budhy...
 ![](img/d19p3.jpeg)
 
-Před olyářem zrovna sedí skupina žen, podle Phurkela prochâzí procesem zasvěcování do budhistických ceremonií...
+Před oltářem zrovna sedí skupina žen, podle Phurkela prochází procesem zasvěcování do budhistických ceremonií...
 ![](img/d19p4.jpeg)
 
 Pokračujeme kolem polí kde se pilně pracuje...
@@ -46,7 +46,7 @@ Protože začíná kapat, rychle se vracíme na pozdní oběd a odpoledne odpoč
 Statistika dne:
 - vzdálenost: 9 
 - nastoupáno: 759
-- čas chůze: x:
+- čas chůze: 3:25
 
 ------
 [Back to Home](Home)
