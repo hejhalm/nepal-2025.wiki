@@ -30,8 +30,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 18 - výhledy na Anapurny cestou do Manangu](day18)
 * [Den 19 - Chito, chito, pani porjo!](day19)
 * [Den 20 - blížíme se k průsmyku](day20)
+* [Den 21 - do High Campu](day21)
 <!-- 
-* [Den 21](day21)
 * [Den 22](day22)
 * [Den 23](day23)
 * [Den 24](day24)
@@ -42,7 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 8.10.:
-- vzdálenost: 269
-- nastoupáno: 14389
-- čas chůze: 88:20
+Celková statistika k 9.10.:
+- vzdálenost: 278
+- nastoupáno: 15337
+- čas chůze: 91:31
