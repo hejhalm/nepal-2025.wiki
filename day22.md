@@ -1,8 +1,8 @@
 # Den 22 - 9.10.2025
 
-Moc jsme toho dnes nenaspali, voda v naší kůlničce sice nezmrzla, ale bylo jen těsne nad nulou. Vstáváme ve 3:30, nebe bez mráčku, venku tak -5. Zasněžené hory jsou nádherně vidět, měsíc svítí jako lampa. 
+Moc jsme toho dnes nenaspali, voda v lahvích u postele sice nezmrzla, ale uvnitř bylo jen těsne nad nulou. Vstáváme ve 3:30, nebe bez mráčku, venku tak -5. Zasněžené hory jsou nádherně vidět, měsíc svítí jako lampa. 
 
-Vycházíme na čelovkách ve 4:30. Za hodinu se začíná rozednívat. Užíváme si východ slunce a těšíme se až paprsky začnou ohřívat i nás. Je opravdu zima...
+Vycházíme na čelovkách ve 4:30. Za hodinu se začíná rozednívat. Užíváme si východ slunce a těšíme se až paprsky začnou ohřívat i nás. Je opravdu zima, zamrzla mi i voda v přívodní hadičce camelbagu, asi jsem nepil dost často...
 
 Za námi jsou vidět Anapurny, na které dopadají první paprsky slunce, uprostřed nejdále Anapurna II, úplná špička osvětlená sluncem, napravo na stejném hřebenu ještě neosvětlená Anapurna IV, ještě více napravo osvětlená Anapurna III... 
 ![](img/d22p1.jpeg)
