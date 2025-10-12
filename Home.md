@@ -32,8 +32,8 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 20 - blížíme se k průsmyku](day20)
 * [Den 21 - do High Campu](day21)
 * [Den 22 - přechod Thorong La do Muktinathu](day22)
+* [Den 23 - odpočinek v Muktinathu](day23)
 <!-- 
-* [Den 23](day23)
 * [Den 24](day24)
 * [Den 25](day25)
 * [Den 26](day26)
@@ -42,7 +42,7 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 10.10.:
-- vzdálenost: 294
-- nastoupáno: 15918
-- čas chůze: 96:35
+Celková statistika k 11.10.:
+- vzdálenost: 298
+- nastoupáno: 16268
+- čas chůze: 98:20

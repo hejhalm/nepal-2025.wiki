@@ -1,4 +1,4 @@
-# Den 23 - 10.10.2025
+# Den 23 - 11.10.2025
 
 Dnes máme volný den v Mugtinathu, počasí opět nádherné, kocháme se východem slunce...
 ![](img/d23p1.jpeg)
