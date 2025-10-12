@@ -1,4 +1,4 @@
-# Den 22 - 9.10.2025
+# Den 22 - 10.10.2025
 
 Moc jsme toho dnes nenaspali, voda v lahvích u postele sice nezmrzla, ale uvnitř bylo jen těsne nad nulou. Vstáváme ve 3:30, nebe bez mráčku, venku tak -5. Zasněžené hory jsou nádherně vidět, měsíc svítí jako lampa. 
 
