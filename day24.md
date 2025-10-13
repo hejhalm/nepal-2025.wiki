@@ -51,7 +51,7 @@ Jdeme projít okolí...
 A dáváme si poctivé capuchino...
 ![](img/d24p25.jpeg)
 
-Pak zpět na hotel, večeře a spát, ráno odlétáme prvním letadlem do Pokhary a vstáváme v 5 hodin.
+Pak zpět na hotel, večeře a spát, ráno odlétáme prvním letadlem do Pokhary a vstáváme v 5 hodin. K večeři jsem si dal místní specialitu Dhido, je to podobné jako Dhal Bat, jen místo rýže se podává hodně hustá ječná kaše s máslem - moc velká dobrota!
 
 Statistika dne:
 - vzdálenost: 19
