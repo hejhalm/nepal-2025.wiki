@@ -34,6 +34,8 @@ A pak pokračujeme stále do kopce k hinduistické soše Shivy...
 Všechny hinduistické svatostánky tady v Nepálu mi připomínají pouťové atrakce...
 ![](img/d25p16.jpeg)
 
+Z lehkého výletu se nakonec vyklubalo solidní převýšeni přes 500 výškových metrů, které ve vlhkém a horkém počasí dalo zabrat.
+
 Je zde rozhled na celé údolí Pokhary, z mraků vystupují masívy osmitisícovek Dhaulagiri, Anapurny i Manaslu
 ![](img/d25p17.jpeg)
 ![](img/d25p18.jpeg)
