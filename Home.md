@@ -35,14 +35,14 @@ Týden před odletem přichází z Kathmandu zprávy o nepokojích generace Z po
 * [Den 23 - odpočinek v Muktinathu](day23)
 * [Den 24 - dolním Mustangem do Jomsomu](day24)
 * [Den 25 - Pokhara](day25)
+* [Den 26 - návrat do Kathmandu](day26)
 <!-- 
-* [Den 26](day26)
 * [Den 27](day27)
 * [Den 28](day28)
 * [Den 29 - odlet domů](day29)
 --> 
 
-Celková statistika k 13.10.:
+Celková statistika k 14.10.:
 - vzdálenost: 327
 - nastoupáno: 17099
 - čas chůze: 105:57
