@@ -21,7 +21,15 @@ Jedeme na letiště, nad Kathmandu je prý silný provoz a tak má náš let hod
 
 A jsme v jiném světě. Cestu taxíkem z letiště do hotelu, která ráno po příletu trvala 10 minut, nyní jedeme skoro třičtvrtě hodiny - Praha je proti tomuto klidné město!
 ![](img/d26p12.jpeg)
-![](img/d26p13.jpeg)
+
+Navečer jdeme ještě na Durbar Square...
+![](img/d26p14.jpeg)
+![](img/d26p15.jpeg)
+![](img/d26p16.jpeg)
+![](img/d26p17.jpeg)
+![](img/d26p18.jpeg)
+![](img/d26p19.jpeg)
+![](img/d26p20.jpeg)
 
 Statistika dne:
 - vzdálenost: 0
