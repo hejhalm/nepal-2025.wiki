@@ -6,7 +6,7 @@ Jíťa to má trochu jinak, smogem taky trpí, ale městská tlačenice jí neva
 
 Nicméně letadlo nám letí až v pátek ráno tak se vydáváme opět do města. Jdeme zpět na Durbar Square, zjistili jsme že součástí vstupenky kterou turisté platí je i prohlídka bývalého královského paláce, který už jsme včera nestihli. 
 
-Nejprve ale jdeme do domu kde přebývá Kumarí. Je to předpubertální dívka která je vybírána z lokálních kandidátek ve věku 4-5 let podle specifický h pravidel. Je považovaná za živoucí bohyni která přináší prosperitu a ochránkyni národa. Po dobu své služby se nesmí nohama dotknout země a žije ve speciálním domě.  
+Nejprve ale jdeme do domu kde přebývá Kumarí. Je to předpubertální dívka která je vybírána z lokálních kandidátek ve věku 4-5 let podle specifických pravidel. Je považovaná za živoucí bohyni která přináší prosperitu a ochránkyni národa. Po dobu své služby se nesmí nohama dotknout země a žije ve speciálním domě.  
 ![](img/d27p1.jpeg)
 ![](img/d27p2.jpeg)
 
