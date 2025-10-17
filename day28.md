@@ -20,7 +20,7 @@ Pak jedeme na oběd domů k Phurkelovi - byli jsme včera pozváni. Jíťa se u�
 ![](img/d28p15.jpeg)
 ![](img/d28p16.jpeg)
 
-Odtud pokračujeme na máměstí Baudanath do templu k velké stúpě kde měla být budhistická puja, jsme docela zklamáni, jde spíše o show pro turisty... 
+Odtud pokračujeme na náměstí Baudanath do templu k velké stúpě kde měla být budhistická puja, jsme docela zklamáni, jde spíše o show pro turisty... 
 ![](img/d28p17.jpeg)
 ![](img/d28p18.jpeg)
 
